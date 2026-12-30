@@ -1,11 +1,11 @@
 ## Hi, I'm Dominique Logan 👋
 
-BIS student at NJIT · WiCS member · Looking for Business Analyst internships
+First-year BIS student at NJIT · WiCS member · Looking for Product Management & Data Analyst internships
 
-- 🔭 I'm currently working on a **white T-shirt project** in IS-117
-- 🌱 I'm learning **e.g. Python, Javascript (Node.js) and SQL**
-- 💼 Portfolio: **[your-username.github.io](https://your-username.github.io)**
-- 📫 Reach me at **your.email@example.com** or on [LinkedIn](https://www.linkedin.com/in/your-linkedin)
+- 🔭 I'm currently working on a **traffic logistics project**
+- 🌱 I'm learning **e.g. Python libraries (NumPy, Pandas, Scikit-learn), Java, and PostgreSQL**
+- 💼 Portfolio: **[dnlog.github.io](https://dnlog.github.io/is117-career-exploration-portfolio/portfolio/index.html)**
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/dominique-logan)
 
 ### Tech I use
 
@@ -19,10 +19,9 @@ BIS student at NJIT · WiCS member · Looking for Business Analyst internships
 ### Featured projects
 
 | Project | What it does | Built with |
-| --- | --- | --- |
-| [Archetype Design Persuasion](https://github.com/dnlog/archetype_design_persusion) | [One line] | [React, Node.js] |
-| [Project Two](https://github.com/your-username/project-two) | [One line] | [Python] |
+| [IS-117 Brand Studio](https://github.com/dnlog/is117-brand-studio) | [Designed an e-commerce website for a white t-shirt] | [HTML, CSS, Javascript] |
+| [CS-100 Roadmap Project](https://github.com/your-username/project-two) | [Simulates a game of Texas Hold'em Poker] | [Python] |
 
 ### Fun fact
 
-[Something memorable about you, e.g. "I built my first website for my cat."]
+[I attended **Hudson County Community College** for my Associate's in Science and Mathematics during high school.]
