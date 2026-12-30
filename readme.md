@@ -19,9 +19,9 @@ First-year BIS student at NJIT · WiCS member · Looking for Product Management 
 ### Featured projects
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [IS-117 Brand Studio](https://github.com/dnlog/is117-brand-studio) | [Designed an e-commerce website for a white t-shirt] | [HTML, CSS, Javascript] |
-| [CS-100 Roadmap Project](https://github.com/dnlog/cs-100-poker-project) | [Simulates a game of Texas Hold'em Poker] | [Python] |
+| IS-117 Brand Studio](https://github.com/dnlog/is117-brand-studio) | Designed an e-commerce website for a white t-shirt | HTML, CSS, Javascript |
+| CS-100 Roadmap Project](https://github.com/dnlog/cs-100-poker-project) | Simulates a game of Texas Hold'em Poker | Python |
 
 ### Fun fact
 
-[I attended **Hudson County Community College** for my Associate's in Science and Mathematics during high school.]
+I attended Hudson County Community College for my **Associate's in Science and Mathematics** during high school.
