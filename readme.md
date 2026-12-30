@@ -17,10 +17,10 @@ First-year BIS student at NJIT · WiCS member · Looking for Product Management 
 <!-- Delete the badges you don't use. To add one, copy a line and change the name, color, and logo. -->
 
 ### Featured projects
-
 | Project | What it does | Built with |
+| --- | --- | --- |
 | [IS-117 Brand Studio](https://github.com/dnlog/is117-brand-studio) | [Designed an e-commerce website for a white t-shirt] | [HTML, CSS, Javascript] |
-| [CS-100 Roadmap Project](https://github.com/your-username/project-two) | [Simulates a game of Texas Hold'em Poker] | [Python] |
+| [CS-100 Roadmap Project](https://github.com/dnlog/cs-100-poker-project) | [Simulates a game of Texas Hold'em Poker] | [Python] |
 
 ### Fun fact
 
