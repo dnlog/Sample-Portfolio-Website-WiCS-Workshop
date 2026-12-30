@@ -24,4 +24,4 @@ First-year BIS student at NJIT · WiCS member · Looking for Product Management 
 
 ### Fun fact
 
-I attended Hudson County Community College for my **Associate's in Science and Mathematics** during high school.
+I attended NJCU (now Kean Jersey City) for a business class during my senior year of high school.
