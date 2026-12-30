@@ -2,7 +2,7 @@
 
 First-year BIS student at NJIT · WiCS member · Looking for Product Management & Data Analyst internships
 
-- 🔭 I'm currently working on a **traffic logistics project**
+- 🔭 I'm currently working on a **traffic logistics project surrounding the Jersey City, Hoboken and lower Manhattan areas**
 - 🌱 I'm learning **Python libraries (NumPy, Pandas, Scikit-learn), Java, and PostgreSQL**
 - 💼 Portfolio: **[dnlog.github.io](https://dnlog.github.io/is117-career-exploration-portfolio/portfolio/index.html)**
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/dominique-logan)
